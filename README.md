@@ -1,16 +1,44 @@
-## Hi there 👋
+## About me
 
-<!--
-**rafaeldyazdi-bit/rafaeldyazdi-bit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a recent Management Information Systems graduate from Texas A&M University's Mays Business School with interests in:
 
-Here are some ideas to get you started:
+* Data Analytics
+* Business Intelligence
+* Business Analysis
+* Healthcare Technology
+* IT Systems & Process Improvement
+* Cloud Technologies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+
+* SQL
+* Tableau
+* Excel
+* C#
+* HTML/CSS
+* AWS Cloud Fundamentals
+
+## Featured Projects
+
+### 
+
+## Certifications
+
+* AWS Certified Cloud Practitioner
+
+## Currently Seeking
+
+Opportunities in:
+
+* Data Analytics
+* Business Analysis
+* Business Intelligence
+* Healthcare IT
+* Technology Consulting
+* Information Systems
+
+## Connect With Me
+
+LinkedIn: linkedin.com/in/rafael-yazdi
+
+
